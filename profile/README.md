@@ -23,7 +23,12 @@ The Open Photometric Lab is DXZ Lighting's public initiative for sharing automot
 
 [Browse the database](https://dxzchina.com/resources/led-light-measurement-database/) · [Download CSV and JSON](https://dxzchina.com/resources/led-light-measurement-database/#downloads) · [Methods and evidence labels](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/docs/08-public-measurement-database.md)
 
-The December 19, 2026 snapshot contains 54 records across 46 models. It separates 20 laboratory records from 34 guide rows. Keep the method, voltage and date with each observation. The [current table](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/data/published-current.csv) adds a separate 20C01 bench reading to 31 rows with reported current.
+**Version 1.1.0 (updated 2026-12-21)** covers **57 distinct models** with photometric rows across **22 schema.org `Dataset` distributions**:
+
+- **v1.0.0 public snapshot (2026-12-19):** 54 photometric records across 46 models (20 laboratory + 34 guide rows), plus the [current table](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/data/published-current.csv) (32 readings across 29 models, adding a separate 20C01 bench reading to 31 rows with reported current).
+- **v1.1.0 in-house laboratory addendum ([2026-12-21](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/tree/main/data/lab-reliability-and-thermal-2026-12-21)):** 14 genuine signed DXZ laboratory models (**11 new** + 3 cross-verified with v1.0.0) from EVERFINE integrating-sphere and GO-HD PDFs, **15 thermal & power-stabilization rows** (14 continuous DC power-analyzer logs + 1 h IR housing surface temperatures), a **measured 12 V vs 24 V comparison** (`DXZ-B-034-Round`: 12.993 V vs 24.060 V), and **175 environmental, aging & ingress reliability qualification records** (GB/T 10485-2025, 2026-06 to 2026-09; staff names redacted).
+
+Keep the method, voltage, date and evidence tier with each observation. Remaining gaps (e.g. 6,000 h LM-80/TM-21 curves and 24 V sphere/GO-HD runs for other models) are labelled explicitly.
 
 ## Project forms
 
@@ -49,7 +54,7 @@ The December 19, 2026 snapshot contains 54 records across 46 models. It separate
 
 ## Engineering repositories
 
-- [Automotive Lighting Engineering Guide](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/README.md) covers optical selection, wiring, environmental testing and validation.
-- [Automotive Lighting Calculators](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/README.md) provides Python and JavaScript implementations, [assumptions for all six models](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/docs/05-six-calculators-and-model-limits.md) and reproducible tests.
+- [Automotive Lighting Engineering Guide](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/README.md) ([Release v1.1.0](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/releases/tag/v1.1.0)) covers optical selection, wiring, environmental testing, OEM/ODM validation and the v1.1.0 public LED measurement database.
+- [Automotive Lighting Calculators](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/README.md) ([Release v2.1.1](https://github.com/DXZ-Lighting/automotive-lighting-calculators/releases/tag/v2.1.1)) provides Python and JavaScript implementations, a [themeable iframe embed widget](https://dxz-lighting.github.io/automotive-lighting-calculators/examples/embed.html?tool=voltage-drop&theme=light), a [WordPress plugin (`[dxz_calculator]`)](https://github.com/DXZ-Lighting/automotive-lighting-calculators/releases/download/v2.1.1/dxz-engineering-calculators-2.1.1.zip), [assumptions for all six models](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/docs/05-six-calculators-and-model-limits.md) and reproducible tests.
 
 For product availability and project enquiries, visit [DXZ Lighting](https://dxzchina.com/).
