@@ -6,14 +6,29 @@ DXZ Lighting is the brand of **Guangdong DXZ Lighting Technology Co., Ltd.**, ba
 
 The Open Photometric Lab is DXZ Lighting's public initiative for sharing automotive lighting engineering resources. Start with the published test methodology and calculators below.
 
-## Official online tools and resources
+## Online lighting tools
 
-- [DXZ Lighting official website](https://dxzchina.com/)
-- [Resources hub — official guides, catalogs, laboratory pages and online tools](https://dxzchina.com/resources/)
-- [LED Work Light Selector](https://dxzchina.com/resources/led-work-light-selector/) — estimates beam-angle spread and steady-state DC amp draw from values you enter.
-- [Throw Distance and DC Voltage Drop Calculator](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/) — estimates throw distance / target lux from peak candela, and resistive voltage drop on one two-wire DC branch. For the voltage-drop estimate, enter the one-way length; the tool counts the outgoing and return conductor. Results are engineering estimates with stated assumptions, not product specifications.
+[Work light selector](https://dxzchina.com/resources/led-work-light-selector/) · [All six calculators](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/) · [Resource library](https://dxzchina.com/resources/)
 
-These calculator pages run on DXZChina.com. The GitHub repositories below document methods, formulas and selected public values; they do not host an alternative calculator or lab database.
+| Task | Open the calculator | Check the inputs |
+| --- | --- | --- |
+| Estimate lux at a target | [Candela to lux](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/#eng-photo) | Intensity in the direction of the target |
+| Check a DC branch | [Voltage drop](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/#eng-vd) | One-way cable length and current or power |
+| Estimate steady current | [Amp draw](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/#eng-amp) | Supply voltage and input power or resistance |
+| Compare beam widths | [Beam spread](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/#eng-beam) | Full angle and target distance |
+| Budget light bar load | [Light bar power](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/#eng-bar) | [Published current at test voltage](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/data/published-current.csv) |
+| Plan a work area | [Excavator lighting](https://dxzchina.com/resources/led-throw-distance-and-voltage-drop-calculator/#eng-exc) | [Zone worksheet and example](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/examples/field-worksheets.md#excavator-lighting-by-zone) |
+
+## Measurement database
+
+[Browse the database](https://dxzchina.com/resources/led-light-measurement-database/) · [Download CSV and JSON](https://dxzchina.com/resources/led-light-measurement-database/#downloads) · [Methods and evidence labels](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/docs/08-public-measurement-database.md)
+
+The December 19, 2026 snapshot contains 54 records across 46 models. It separates 20 laboratory records from 34 guide rows. Keep the method, voltage and date with each observation. The [current table](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/data/published-current.csv) adds a separate 20C01 bench reading to 31 rows with reported current.
+
+## Project forms
+
+- [Supplier verification](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/examples/supplier-verification.csv) and [sample acceptance](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/examples/sample-acceptance.csv) for [OEM/ODM projects](https://dxzchina.com/oem-odm/).
+- [Forklift projection trial log](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/examples/forklift-projection-log.csv) and [geometry examples](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/examples/field-worksheets.md#forklift-warning-projection). Record actual floor positions separately.
 
 ## Public laboratory methods and records
 
@@ -24,11 +39,9 @@ These calculator pages run on DXZChina.com. The GitHub repositories below docume
 - [EVERFINE GO-HD goniophotometer testing methodology](https://dxzchina.com/dxz-laboratory/research-library/goniophotometer-testing/) — how directional light distribution is measured and reported.
 - [Public LED report excerpts and data dictionary](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/data/public-report-excerpts-2026-12-18/README.md) and [structured JSON excerpt](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/data/public-report-excerpts-2026-12-18/dxz-public-report-excerpts.json) — selected values already published on the laboratory pages above, with conditions and limits. They are not new measurements, raw measurement files, complete reports or a measured-current database.
 
-## Open engineering references
+## Engineering repositories
 
-- [Automotive Lighting Engineering Guide](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/README.md) — engineers' questions on optics, electrical systems, environmental durability, regulations and OEM/ODM validation, with boundaries on what standards and records prove.
-- [Engineering guide data notes](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/data/README.md) — what the indexes, derived examples and structured excerpts include and exclude. The [test-record index](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/data/test-record-index.csv) is an index only, not published measurement values.
-- [Engineering checklists](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/tree/main/examples) — general planning aids for [forklift lighting evaluation](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/examples/forklift-light-checklist.md), [work-light selection](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/examples/work-light-selection-worksheet.md) and [OEM/ODM evidence](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/examples/oem-odm-evidence-checklist.md). They are not measured floor-projection data, machine-specific layouts or signed sample acceptance records.
-- [Automotive Lighting Calculators](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/README.md) — MIT-licensed reference code and documentation for the throw-distance and two-wire DC voltage-drop formulas, with [photometric formulas](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/docs/01-photometric-formulas.md), [DC voltage-drop formulas](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/docs/02-dc-voltage-drop-formulas.md) and [reproducible test cases](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/data/README.md). Its examples are calculations under stated assumptions, not a measured-current or product-performance database.
+- [Automotive Lighting Engineering Guide](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/README.md) covers optical selection, wiring, environmental testing and validation.
+- [Automotive Lighting Calculators](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/README.md) provides Python and JavaScript implementations, [assumptions for all six models](https://github.com/DXZ-Lighting/automotive-lighting-calculators/blob/main/docs/05-six-calculators-and-model-limits.md) and reproducible tests.
 
-Use the official DXZ website for product information and current commercial availability. Use this GitHub organization for the methods, formulas, scope notes and public-background explanations behind that material. Repository code is MIT licensed; documentation and original data use the license stated in each repository.
+For product availability and project enquiries, visit [DXZ Lighting](https://dxzchina.com/).
