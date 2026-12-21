@@ -39,6 +39,14 @@ The December 19, 2026 snapshot contains 54 records across 46 models. It separate
 - [EVERFINE GO-HD goniophotometer testing methodology](https://dxzchina.com/dxz-laboratory/research-library/goniophotometer-testing/) — how directional light distribution is measured and reported.
 - [Public LED report excerpts and data dictionary](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/data/public-report-excerpts-2026-12-18/README.md) and [structured JSON excerpt](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/data/public-report-excerpts-2026-12-18/dxz-public-report-excerpts.json) — selected values already published on the laboratory pages above, with conditions and limits. They are not new measurements, raw measurement files, complete reports or a measured-current database.
 
+## Application and wiring guides
+
+- [How to Wire LED Work Lights](https://dxzchina.com/how-to-wire-led-work-lights/) — 12 V / 24 V relay wiring, DC voltage-drop formula, and worked benchmark.
+- [LED Light Bar Wiring Harness & Relay Guide](https://dxzchina.com/led-light-bar-wiring-harness-relay-guide/) — harness sizing, fuse selection, and 20C01 / 20C02 bench readings.
+- [Excavator Lights](https://dxzchina.com/excavator-lights/) — zone lighting worksheet, published lamp inputs, and worked lamp-count calculation.
+- [Blue Spot vs Red Zone Forklift Lights](https://dxzchina.com/blue-spot-vs-red-zone-forklift-lights/) — projection geometry reference table and stationary trial fields.
+- [In-House Testing Laboratory](https://dxzchina.com/in-house-testing-laboratory/) — overview of DXZ's 12 in-house test capabilities and open photometric links.
+
 ## Engineering repositories
 
 - [Automotive Lighting Engineering Guide](https://github.com/DXZ-Lighting/automotive-lighting-engineering-guide/blob/main/README.md) covers optical selection, wiring, environmental testing and validation.
